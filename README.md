@@ -1,8 +1,8 @@
-# pxtroniwnl.github.io — Portfolio
+# Portfolio — Alejandro Patrón
 
-Personal portfolio of **Alejandro Patrón** — AI startups on top of solid data engineering. Dark liquid-glass design, bilingual (EN/ES), built with Next.js and deployed as a static site to GitHub Pages.
+Personal portfolio — AI startups on top of solid data engineering. Dark liquid-glass design, bilingual (EN/ES), built with Next.js and deployed as a static site to GitHub Pages.
 
-**Live:** [pxtroniwnl.github.io](https://pxtroniwnl.github.io)
+**Live:** [pxtroniwnl.github.io/portfolio-web](https://pxtroniwnl.github.io/portfolio-web)
 
 ## Stack
 
@@ -25,10 +25,6 @@ All copy lives in `src/content/en.ts` and `src/content/es.ts` (typed by `src/con
 
 ## Deploy
 
-Pushes to `main` trigger `.github/workflows/deploy.yml`, which builds the static export and publishes it to GitHub Pages.
+Pushes to `main` trigger `.github/workflows/deploy.yml`, which builds the static export (with `BASE_PATH=/portfolio-web`) and publishes it to GitHub Pages.
 
-One-time setup:
-
-1. Create the repo **`pxtroniwnl/pxtroniwnl.github.io`** on GitHub.
-2. In the repo: **Settings → Pages → Source → GitHub Actions**.
-3. Push this project to `main`.
+One-time setup: in the repo, **Settings → Pages → Source → GitHub Actions**.

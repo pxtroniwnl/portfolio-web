@@ -21,7 +21,7 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pxtroniwnl.github.io"),
+  metadataBase: new URL("https://pxtroniwnl.github.io/portfolio-web"),
   title: "Alejandro Patrón — AI Startups & Data Engineering",
   description:
     "I build AI-powered startups on top of solid data engineering. From Cartagena, Colombia — turning messy, real-world data into products people actually use.",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Alejandro Patrón — AI Startups & Data Engineering",
     description:
       "I build AI-powered startups on top of solid data engineering. Building Bequo from Cartagena, shipping to the world.",
-    url: "https://pxtroniwnl.github.io",
+    url: "https://pxtroniwnl.github.io/portfolio-web",
     siteName: "Alejandro Patrón",
     type: "website",
   },
